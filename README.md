@@ -6,6 +6,7 @@ A scroll-driven, Apple-style **exploded-view 3D product showcase** for a fiction
 <img src="images/<img width="947" height="482" alt="Screenshot 2026-12-12 004840" src="https://github.com/user-attachments/assets/ce3fb0e0-f2a9-467e-b6a2-e0b6ddf75833" />
 " alt="Demo" width="500">
 
+Live Link for testing : "https://aero-x1-showcase-1.onrender.com"
 ---
 
 ## Features
