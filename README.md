@@ -3,6 +3,7 @@
 A scroll-driven, Apple-style **exploded-view 3D product showcase** for a fictional autonomous inspection drone. You scroll, the camera orbits the procedurally built drone, the drone comes apart into its sub-assemblies, spec callouts pulled from a database fade in, and then it snaps back together next to a lead-capture form.
 
 **Stack:** Vite · React 19 · Three.js · @react-three/fiber · @react-three/drei · @react-three/postprocessing · GSAP ScrollTrigger · Supabase · Tailwind CSS v4 · lucide-react
+![Uploading Screenshot 2026-12-12 004840.png…]()
 
 ---
 
