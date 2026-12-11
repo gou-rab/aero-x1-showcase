@@ -1,0 +1,35 @@
+{
+  "name": "aero-x1-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AERO-X1 — scroll-driven exploded-view 3D product showcase built with React Three Fiber, GSAP ScrollTrigger and Supabase.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pmndrs/assets": "^1.7.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.90.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}
